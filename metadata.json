@@ -1,0 +1,6 @@
+{
+  "name": "هم‌کلام — چت‌بات هوشمند سفارشی",
+  "description": "دستیار گفت‌وگوی همه‌کاره با پشتیبانی از Base URL و کلید API شخصی برای سرویس‌های سازگار با OpenAI، Anthropic و Gemini.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

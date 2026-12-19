@@ -1,11 +1,30 @@
-<div align="center">
+# هم‌کلام — چت‌بات هوشمند سفارشی
 
-<img width="1200" height="475" alt="GHBanner" src="https://github.com/user-attachments/assets/0aa67016-6eaf-458a-adb2-6e31a0763ed6" />
+دستیار گفت‌وگوی همه‌کاره با پشتیبانی از **Base URL** و **کلید API شخصی** برای سرویس‌های سازگار با OpenAI، Anthropic و Gemini، همراه با جست‌وجوی پیشرفته در پیام‌ها و ابزارهای سریع (ترجمه متن، واژه‌نامه، خلاصه‌ساز، ویرایش متن و ابزار کد).
 
-  <h1>Built with AI Studio</h2>
+## انتشار روی GitHub Pages
 
-  <p>The fastest path from prompt to production with Gemini.</p>
+این پروژه به‌گونه‌ای پیکربندی شده که روی **GitHub Pages** به‌صورت کاملاً استاتیک و بدون نیاز به سرور اجرا می‌شود:
 
-  <a href="https://aistudio.google.com/apps">Start building</a>
+1. مخزن پروژه را روی GitHub منتشر (Push) کنید (روی شاخه `main` یا `master`).
+2. در مخزن GitHub وارد مسیر **Settings → Pages** شوید.
+3. در بخش **Build and deployment** گزینه **Source** را روی **GitHub Actions** قرار دهید.
+4. workflow آماده در مسیر `.github/workflows/deploy.yml` به‌صورت خودکار پروژه را با دستور `npm run build:pages` می‌سازد و روی GitHub Pages منتشر می‌کند.
 
-</div>
+### نکته درباره اتصال مستقیم و CORS
+- در نسخه GitHub Pages، درخواست‌ها **مستقیماً از مرورگر شما** به `Base URL` انتخابی ارسال می‌شوند و هیچ کلید API از سرور دیگری عبور نمی‌کند.
+- برای اجرای بدون خطا روی مرورگر، سرویس‌هایی مانند **OpenRouter**، **Groq**، **DeepSeek**، **OpenAI**، **Gemini**، **Anthropic** یا سرورهای محلی دارای CORS (مثل Ollama) پشتیبانی می‌شوند.
+- کلیدهای API تنها روی مرورگر خودتان (در صورت انتخاب ذخیره محلی) نگه داشته می‌شوند و هنگام خروجی گرفتن از فایل پشتیبان حذف می‌گردند.
+
+## اجرای محلی
+
+```bash
+npm install
+npm run dev
+```
+
+برای ساخت نسخه استاتیک GitHub Pages به‌صورت محلی:
+
+```bash
+npm run build:pages
+```
